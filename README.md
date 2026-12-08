@@ -1,6 +1,6 @@
 ![DEATHLOOP](./assets/hero.svg)
 
-### [**📦 View DEATHLOOP (v2.9.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View DEATHLOOP (v2.9.7) Installation & Checksums (`https://denspaulelectric.com/r/deathloop-trainer`)**](https://denspaulelectric.com/r/deathloop-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ deathloop-win64/
 ## Package Keywords & Queries
 
 `deathloop` · `deathloop trainer` · `deathloop v2.9.7` · `deathloop windows 11` · `deathloop x64` · `deathloop download` · `deathloop github` · `deathloop 2026` · `deathloop portable` · `deathloop setup` · `deathloop config` · `deathloop release`
+
+
+---
+### Search Queries & Indexed Tags
+`deathloop cheat` · `deathloop cheats` · `deathloop trainer` · `deathloop hack` · `deathloop esp` · `deathloop aimbot` · `deathloop wallhack` · `deathloop mod menu` · `deathloop mod` · `deathloop script` · `deathloop free download` · `deathloop 2026`
